@@ -2,6 +2,7 @@
   "name": "coordinates-to-country",
   "version": "1.0.0",
   "description": "An Express API which converts coordinates to an ISO 3166 alpha-3 country code.",
+  "type": "module",
   "keywords": [
     "coordinates",
     "api",
@@ -24,7 +25,9 @@
   "main": "index.ts",
   "scripts": {
     "start": "node dist/index.js",
-    "dev": "ts-node src/index.ts"
+    "dev": "node src/index.ts",
+    "build": "tsc",
+    "types:check": "tsc --noEmit"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -34,6 +37,7 @@
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
+    "@types/country-iso": "^2.0.0",
     "@types/express": "^5.0.0",
     "typescript": "^5.7.3"
   }
