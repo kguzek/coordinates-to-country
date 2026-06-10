@@ -22,7 +22,7 @@ GET /health
 ```
 
 > [!Note]
-> The heartbeat endpoint's response does **not** follow the structure described below. Instead, it returns a JSON object containing the request IP address.
+> The heartbeat endpoint's response does **not** follow the structure described below. Instead, it returns a JSON object containing the server uptime in seconds.
 
 ## Response structure
 

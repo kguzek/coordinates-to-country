@@ -41,8 +41,9 @@ app.use(
   }),
 );
 
-app.get("/health", (req, res) => {
-  res.status(200).json({ status: "ok", ip: req.ip });
+app.get("/health", (_, res) => {
+  const uptime = Math.round(process.uptime() * 100) / 100;
+  res.status(200).json({ status: "ok", uptime });
 });
 
 app.get("/:lat/:lng", (req, res) => {
