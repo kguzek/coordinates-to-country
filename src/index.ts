@@ -42,7 +42,7 @@ app.use(
 );
 
 app.get("/health", (req, res) => {
-  res.status(200).json({ status: "ok", requestIp: req.ip });
+  res.status(200).json({ status: "ok", ip: req.ip });
 });
 
 app.get("/:lat/:lng", (req, res) => {
