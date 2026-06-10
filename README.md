@@ -22,7 +22,7 @@ GET /health
 ```
 
 > [!Note]
-> The heartbeat endpoint's response does **not** follow the structure described below.
+> The heartbeat endpoint's response does **not** follow the structure described below. Instead, it returns a JSON object containing the request IP address.
 
 ## Response structure
 
@@ -30,11 +30,11 @@ Responses are formatted as JSON.
 
 ### 200 response
 
-```json
+```jsonc
 {
   "error": null,
   "iso2": "PL", // can be null
-  "iso3": "POL"
+  "iso3": "POL",
 }
 ```
 
